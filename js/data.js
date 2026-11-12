@@ -1,6 +1,6 @@
 window.APP_DATA = {
-  "version": "2.99",
-  "updatedAt": "2026-10-24",
+  "version": "3.00",
+  "updatedAt": "2026-11-12",
   "attitude": {
     "like": "assets/ui/like.png",
     "hate": "assets/ui/hate.png",
@@ -5309,6 +5309,46 @@ window.APP_DATA = {
           "F3",
           "F47",
           "F82"
+        ]
+      },
+      "source": "manual"
+    },
+    {
+      "id": "Dudu",
+      "name": "嘟嘟",
+      "en": "Dudu",
+      "group": "韩服3星",
+      "personality": "lively",
+      "aliases": [
+        "Dudu",
+        "두두"
+      ],
+      "img": "assets/chars/Dudu.png",
+      "fav": {
+        "love": [
+          "F52",
+          "F83"
+        ],
+        "like": [
+          "F2",
+          "F24",
+          "F31",
+          "F32",
+          "F33",
+          "F34",
+          "F35",
+          "F36",
+          "F37",
+          "F60",
+          "F90"
+        ],
+        "hate": [
+          "F16",
+          "F17",
+          "F56",
+          "F57",
+          "F87",
+          "F88"
         ]
       },
       "source": "manual"
