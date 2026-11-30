@@ -1,6 +1,6 @@
 window.APP_DATA = {
-  "version": "3.00",
-  "updatedAt": "2026-11-12",
+  "version": "3.0.1",
+  "updatedAt": "2026-11-30",
   "attitude": {
     "like": "assets/ui/like.png",
     "hate": "assets/ui/hate.png",
@@ -5349,6 +5349,47 @@ window.APP_DATA = {
           "F57",
           "F87",
           "F88"
+        ]
+      },
+      "source": "manual"
+    },
+    {
+      "id": "Iris",
+      "name": "伊丽丝",
+      "en": "Iris",
+      "group": "韩服3星",
+      "personality": "pure",
+      "aliases": [
+        "Iris",
+        "아이리스"
+      ],
+      "img": "assets/chars/Iris.png",
+      "fav": {
+        "love": [
+          "F38",
+          "F68"
+        ],
+        "like": [
+          "F1",
+          "F14",
+          "F31",
+          "F32",
+          "F33",
+          "F34",
+          "F35",
+          "F36",
+          "F37",
+          "F50",
+          "F80",
+          "F90"
+        ],
+        "hate": [
+          "F5",
+          "F12",
+          "F40",
+          "F41",
+          "F69",
+          "F76"
         ]
       },
       "source": "manual"
