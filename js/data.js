@@ -1,6 +1,6 @@
 window.APP_DATA = {
-  "version": "3.0.1",
-  "updatedAt": "2026-11-30",
+  "version": "3.0.2",
+  "updatedAt": "2026-12-07",
   "attitude": {
     "like": "assets/ui/like.png",
     "hate": "assets/ui/hate.png",
@@ -5390,6 +5390,46 @@ window.APP_DATA = {
           "F41",
           "F69",
           "F76"
+        ]
+      },
+      "source": "manual"
+    },
+    {
+      "id": "Murphy",
+      "name": "墨菲",
+      "en": "Murphy",
+      "group": "韩服3星",
+      "personality": "gloomy",
+      "aliases": [
+        "Murphy",
+        "머피"
+      ],
+      "img": "assets/chars/Murphy.png",
+      "fav": {
+        "love": [
+          "F59",
+          "F89"
+        ],
+        "like": [
+          "F25",
+          "F31",
+          "F32",
+          "F33",
+          "F34",
+          "F35",
+          "F36",
+          "F37",
+          "F53",
+          "F7",
+          "F81",
+          "F90"
+        ],
+        "hate": [
+          "F11",
+          "F23",
+          "F44",
+          "F61",
+          "F71"
         ]
       },
       "source": "manual"
