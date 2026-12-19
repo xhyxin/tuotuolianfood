@@ -1,6 +1,6 @@
 window.APP_DATA = {
-  "version": "3.0.2",
-  "updatedAt": "2026-12-07",
+  "version": "3.0.3",
+  "updatedAt": "2026-12-18",
   "attitude": {
     "like": "assets/ui/like.png",
     "hate": "assets/ui/hate.png",
@@ -5430,6 +5430,47 @@ window.APP_DATA = {
           "F44",
           "F61",
           "F71"
+        ]
+      },
+      "source": "manual"
+    },
+    {
+      "id": "Crepe(Awaken)",
+      "name": "可丽饼（入魔）",
+      "en": "Crepe(Awaken)",
+      "group": "韩服3星",
+      "personality": "frenzy",
+      "aliases": [
+        "Crepe",
+        "크레페(맛들림)",
+        "可丽饼(着魔)",
+        "可丽饼"
+      ],
+      "img": "assets/chars/CrepeSkin4.png",
+      "fav": {
+        "love": [
+          "F49",
+          "F79"
+        ],
+        "like": [
+          "F10",
+          "F21",
+          "F31",
+          "F32",
+          "F33",
+          "F34",
+          "F35",
+          "F36",
+          "F37",
+          "F64",
+          "F90"
+        ],
+        "hate": [
+          "F5",
+          "F8",
+          "F40",
+          "F66",
+          "F76"
         ]
       },
       "source": "manual"
